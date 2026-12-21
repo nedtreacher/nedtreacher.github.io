@@ -33,6 +33,5 @@ function weatherShowFn(data) {
 	$('#wind-speed').
 		html(`Wind Speed: ${Number(data.wind.speed).toFixed(1)} m/s`);
 	$('#weather-icon').
-		attr('src',
-			`...`);
+		html('<img src="http://openweathermap.org/img/w/' + result.weather[0].icon + '.png">')
 }
