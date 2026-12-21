@@ -31,6 +31,8 @@ function weatherShowFn(data) {
 		html(`${Number(data.main.temp).toFixed(1)}°C`);
 	$('#wind-speed').
 		html(`Wind Speed: ${Number(data.wind.speed).toFixed(1)} m/s`);
-	$('#weather-icon')
-	.attr('src', `https://openweathermap.org/img/wn${result.weather[0].icon}@2x.png`);
+	var iconcode = data.weather[0].icon;
+	var iconurl = "http://openweathermap.org/img/w/" + iconcode + ".png";
+	$('#weather-icon').
+		attr('src', iconurl);
 }
