@@ -22,10 +22,6 @@
       animation: flash 1.75s ease infinite;
     }
 
-    .weather-info {
-      display: none;
-    }
-
     .column {
       background: #01212b;
       width: 50%; 
@@ -95,7 +91,35 @@
       font-size: 16px;
     }
 
-    
+    #weather-info {
+      display: none;
+    }
+
+    #weather-icon {
+    width: 100px;
+    height: 100px;
+    }
+
+    #temperature {
+        font-size: 24px;
+        font-weight: bold;
+        margin: 8px 0;
+    }
+
+    #description {
+        font-size: 18px;
+        margin-bottom: 10px;
+    }
+
+    #wind-speed {
+        font-size: 16px;
+        color: rgb(255, 0, 0);
+    }
+
+    #date {
+        font-size: 14px;
+        color: rgb(255, 0, 0);
+    }
 
     @keyframes flash {
       0% {
@@ -169,6 +193,7 @@
       </marquee>
     </div>
 
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
     <script src= "https://momentjs.com/downloads/moment.min.js">
 	  </script>
 	  <script src="weather-script.js"></script>

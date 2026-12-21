@@ -4,7 +4,7 @@ const apiKey =
 	'5a6ede2f8afa2f60585fd6cc6f3cfba0';
 
 $(document).ready(function () {
-	weatherFn('Wellington'); // Set Wellington as the initial city
+	weatherShowFn('Wellington'); // Set Wellington as the initial city
 });
 
 function weatherShowFn(data) {
