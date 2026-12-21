@@ -1,7 +1,7 @@
 const url =
 	'https://api.openweathermap.org/data/2.5/weather';
 const apiKey =
-	'f00c38e0279b7bc85480c3fe775d518c';
+	'5a6ede2f8afa2f60585fd6cc6f3cfba0';
 
 $(document).ready(function () {
 	weatherFn('Wellington'); // Set Wellington as the initial city
