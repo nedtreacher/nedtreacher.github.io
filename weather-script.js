@@ -4,7 +4,7 @@ const apiKey =
 	'5a6ede2f8afa2f60585fd6cc6f3cfba0';
 
 $(document).ready(function () {
-	weatherFn('Wellington, New Zealand'); // Set Wellington as the initial city
+	weatherFn('Wellington'); // Set Wellington as the initial city
 });
 
 async function weatherFn(cName) {
@@ -25,6 +25,7 @@ async function weatherFn(cName) {
 
 function weatherShowFn(data) {
 	$('#city-name').text(data.name);
+	$('#country-name').text(data.sys.country);
 	$('#date').text(moment().
 		format('MMMM Do YYYY'));
 	$('#temperature').
