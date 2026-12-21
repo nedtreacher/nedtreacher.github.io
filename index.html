@@ -91,31 +91,38 @@
       font-size: 16px;
     }
 
-    
-    #date {
-        font-size: 14px;
-        color: rgb(255, 0, 0);
+    #weather-info {
+      display:inline;
     }
     
+    #date {
+      font-size: 14px;
+      color: rgb(255, 0, 0);
+      display:inline;
+    }
     
     #city-name {
-        font-size: 14px;
-        color: rgb(255, 0, 0);
+      font-size: 14px;
+      color: rgb(255, 0, 0);
+      display:inline;
     }
 
     #weather-icon {
-    width: 100px;
-    height: 100px;
+      width: 100px;
+      height: 100px;
+      display:inline;
     }
 
     #temperature {
-        font-size: 14px;
-        font-weight: bold;
+      font-size: 14px;
+      font-weight: bold;
+      display:inline;
     }
 
     #wind-speed {
-        font-size: 14px;
-        color: rgb(255, 0, 0);
+      font-size: 14px;
+      color: rgb(255, 0, 0);
+      display:inline;
     }
 
     @keyframes flash {
@@ -181,11 +188,11 @@
     <div class="sticker"> 
       <marquee behavior="scroll" direction="left">
         <div id="weather-info">
-          <p id="date"></p>
-          <p id="city-name"></p>				
+          <div id="date"></div>
+          <div id="city-name"></div>				
           <img id="weather-icon" src="" alt="Weather Icon">
-          <p id="temperature"></p>
-          <p id="wind-speed"></p>
+          <div id="temperature"></div>
+          <div id="wind-speed"></div>
         </div>
       </marquee>
     </div>
