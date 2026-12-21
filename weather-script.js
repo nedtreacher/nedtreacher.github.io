@@ -29,8 +29,6 @@ function weatherShowFn(data) {
 		format('MMMM Do YYYY, h:mm:ss a'));
 	$('#temperature').
 		html(`${data.main.temp}°C`);
-	$('#description').
-		text(data.weather[0].description);
 	$('#wind-speed').
 		html(`Wind Speed: ${data.wind.speed} m/s`);
 	$('#weather-icon').
