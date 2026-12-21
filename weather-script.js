@@ -25,7 +25,6 @@ async function weatherFn(cName) {
 
 function weatherShowFn(data) {
 	$('#city-name').text(data.name);
-	$('#country').text(data.sys.country);
 	$('#date').text(moment().
 		format('MMMM Do YYYY'));
 	$('#temperature').
