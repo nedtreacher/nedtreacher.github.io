@@ -4,6 +4,7 @@
     <title>Ned's Place</title>
 
     <link rel="icon" type="image/x-icon" href="/images/favicon.ico">
+    <link rel="stylesheet" type="text/css" href="/weather-widget/css/weather-widget.css?v=2">
 
     <style>
 
@@ -152,7 +153,8 @@
 
     <div class="sticker"> 
       <marquee behavior="scroll" direction="left">
-        Hi I am Ned
+        <iframe id="widget-iframe" width="280px" height="113px"
+        src="https://services.metservice.com/weather-widget/widget?params=blue|small|landscape|days-1|modern&loc=wellington&type=urban" allowtransparency="true" style="border:none"></iframe>
       </marquee>
     </div>
 
