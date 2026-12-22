@@ -17,8 +17,13 @@
       margin: 0;
       padding: 75px 225px 75px 225px;
       background-color:black; 
-      background-size: 550px 550px, 350px 350px, 250px 250px, 150px 150px;
-      background-position: 0 0, 40px 60px, 130px 270px, 70px 100px;
+      position: absolute;
+      display: inline-block;
+      background-size: 30px 30px;
+      background-size: 50vmin 50vmin;
+      background-position: 0 0, 15% 5%, 22% 45%, 45% 56%, 60% 60%, 75% 3%, 87% 88%, 91% 3%;
+      background-repeat: no-repeat no-repeat;
+      overflow: hidden;
       animation: flash 1.75s ease infinite;
     }
 
@@ -81,7 +86,7 @@
 
     .sticker{
       width: 100%;
-      height: 30px;
+      height: 25px;
       background: #dbd2fe;
       border-bottom: 5px solid black;
       display: flex;
@@ -140,10 +145,18 @@
             radial-gradient(white, rgba(255,255,255,.2) 2px, transparent 40px),
             radial-gradient(white, rgba(255,255,255,.15) 1px, transparent 30px),
             radial-gradient(white, rgba(255,255,255,.1) 2px, transparent 40px),
+            radial-gradient(rgba(255,255,255,.4), rgba(255,255,255,.1) 0.5px, transparent 25px),
+            radial-gradient(white, rgba(255,255,255,.2) 2px, transparent 40px),
+            radial-gradient(white, rgba(255,255,255,.15) 1px, transparent 30px),
+            radial-gradient(white, rgba(255,255,255,.1) 2px, transparent 40px),
             radial-gradient(rgba(255,255,255,.4), rgba(255,255,255,.1) 0.5px, transparent 25px);
       }
       25% {
           background-image:
+            radial-gradient(white, rgba(255,255,255,.2) 1.5px, transparent 35px),
+            radial-gradient(white, rgba(255,255,255,.15) 0.5px, transparent 25px),
+            radial-gradient(white, rgba(255,255,255,.1) 1.5px, transparent 35px),
+            radial-gradient(rgba(255,255,255,.4), rgba(255,255,255,.1) 1px, transparent 30px),
             radial-gradient(white, rgba(255,255,255,.2) 1.5px, transparent 35px),
             radial-gradient(white, rgba(255,255,255,.15) 0.5px, transparent 25px),
             radial-gradient(white, rgba(255,255,255,.1) 1.5px, transparent 35px),
@@ -154,6 +167,10 @@
             radial-gradient(white, rgba(255,255,255,.2) 1px, transparent 30px),
             radial-gradient(white, rgba(255,255,255,.15) 1px, transparent 30px),
             radial-gradient(white, rgba(255,255,255,.1) 1px, transparent 30px),
+            radial-gradient(rgba(255,255,255,.4), rgba(255,255,255,.1) 1.5px, transparent 35px),
+            radial-gradient(white, rgba(255,255,255,.2) 1px, transparent 30px),
+            radial-gradient(white, rgba(255,255,255,.15) 1px, transparent 30px),
+            radial-gradient(white, rgba(255,255,255,.1) 1px, transparent 30px),
             radial-gradient(rgba(255,255,255,.4), rgba(255,255,255,.1) 1.5px, transparent 35px);
       }
       75% {
@@ -161,10 +178,18 @@
             radial-gradient(white, rgba(255,255,255,.2) 1.5px, transparent 35px),
             radial-gradient(white, rgba(255,255,255,.15) 1.5px, transparent 35px),
             radial-gradient(white, rgba(255,255,255,.1) 1.5px, transparent 35px),
+            radial-gradient(rgba(255,255,255,.4), rgba(255,255,255,.1) 1px, transparent 30px),
+            radial-gradient(white, rgba(255,255,255,.2) 1.5px, transparent 35px),
+            radial-gradient(white, rgba(255,255,255,.15) 1.5px, transparent 35px),
+            radial-gradient(white, rgba(255,255,255,.1) 1.5px, transparent 35px),
             radial-gradient(rgba(255,255,255,.4), rgba(255,255,255,.1) 1px, transparent 30px);
       }
       100% {
             background-image:
+              radial-gradient(white, rgba(255,255,255,.2) 2px, transparent 40px),
+              radial-gradient(white, rgba(255,255,255,.15) 1px, transparent 30px),
+              radial-gradient(white, rgba(255,255,255,.1) 2px, transparent 40px),
+              radial-gradient(rgba(255,255,255,.4), rgba(255,255,255,.1) 0.5px, transparent 25px),
               radial-gradient(white, rgba(255,255,255,.2) 2px, transparent 40px),
               radial-gradient(white, rgba(255,255,255,.15) 1px, transparent 30px),
               radial-gradient(white, rgba(255,255,255,.1) 2px, transparent 40px),
