@@ -13,25 +13,17 @@
       }
     
       /* Padding top right bottom left */
-    
     body {
       margin: 0;
       padding: 75px 225px 75px 225px;
       background-color:black; 
-      position: absolute;
-      display: inline-block;
-      background-image: /* radial-gradient(#97F1FA 20%, transparent 0),  */
-      radial-gradient(#97F1FA 20%, transparent 0), radial-gradient(#97F1FA 20%, transparent 0), radial-gradient(#97F1FA 20%, transparent 0), radial-gradient(#97F1FA 20%, transparent 0), radial-gradient(#97F1FA 20%, transparent 0), radial-gradient(#97F1FA 20%, transparent 0), radial-gradient(#97F1FA 20%, transparent 0), radial-gradient(#97F1FA 20%, transparent 0);
-      background-size: 30px 30px;
-      background-size: 50vmin 50vmin;
-      background-position: 0 0, 15% 5%, 22% 45%, 45% 56%, 60% 60%, 75% 3%, 87% 88%, 91% 3%;
-      background-repeat: no-repeat no-repeat;
-      overflow: hidden;
+      background-size: 550px 550px, 350px 350px, 250px 250px, 150px 150px;
+      background-position: 0 0, 40px 60px, 130px 270px, 70px 100px;
       animation: flash 1.75s ease infinite;
     }
 
     img {
-            vertical-align: middle;
+      vertical-align: middle;
         }
 
     .column {
@@ -89,9 +81,10 @@
 
     .sticker{
       width: 100%;
-      height: 28px;
+      height: 30px;
       background: #dbd2fe;
       border-bottom: 5px solid black;
+      display: flex;
       justify-content: center;
       align-items: center;
     }
@@ -202,7 +195,7 @@
     </nav>
 
     <div class="sticker"> 
-      <marquee behavior="scroll" direction="right">
+      <marquee behavior="scroll" direction="left">
         <div id="weather-info">
           <div id="date"></div>
           <div style="font-size: 14px; display:inline;">•</div>
