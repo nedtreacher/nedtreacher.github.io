@@ -54,11 +54,16 @@
     }
 
     .site-name {
-      font-family: "oswald";
-      font-size: 30px;
-      color:rgb(9, 46, 138);
+      font-family: 'Trebuchet MS', sans-serif;
+      font-size: 25px;
+      color:black;
       letter-spacing: 2px;
+      display:inline;
     }
+
+    .apples {
+      display:inline
+      }
 
     .navigation {
       background: whitesmoke;
@@ -92,7 +97,7 @@
     
     .section{
       color:white;
-      font-family: "oswald";
+      font-family: 'Trebuchet MS', sans-serif;
       font-size: 16px;
     }
     
@@ -100,21 +105,21 @@
       display:inline;
       padding: 5px;
       font-size: 14px;
-      font-family: "oswald";
+      font-family: 'Trebuchet MS', sans-serif;
     }
     
     #city-name {
       display:inline;
       padding: 5px;
       font-size: 14px;
-      font-family: "oswald";
+      font-family: 'Trebuchet MS', sans-serif;
     }
 
     #icon {
       display:inline;
       padding: 5px;
       font-size: 14px;
-      font-family: "oswald";
+      font-family: 'Trebuchet MS', sans-serif;
     }
 
     #weather-icon {
@@ -125,14 +130,14 @@
       display:inline;
       padding: 5px;
       font-size: 14px;
-      font-family: "oswald";
+      font-family: 'Trebuchet MS', sans-serif;
     }
 
     #wind-speed {
       display:inline;
       padding: 5px;
       font-size: 14px;
-      font-family: "oswald";
+      font-family: 'Trebuchet MS', sans-serif;
     }
 
     @keyframes flash {
@@ -197,19 +202,25 @@
 
       <header></header>
 
+      <!-- Title banner -->
       <div class="banner">
+        <div class="apples">
+          <img src="images/dino.png" alt="Stegosaur loves apples"></div>
+        </div>
         <div class="site-name">
           <h1>Welcome to my website!</h1>
         </div>
       </div>
 
+      <!-- Navigation bar for external links -->
       <nav class="navigation">
-        <div class="navi-link">
-            <a href="https://eddyn.nz/">Home</a>
-            <a href="https://neens-screens.neocities.org/">Nina's Website!</a>
-        </div>
-    </nav>
+          <div class="navi-link">
+              <a href="https://eddyn.nz/">Home</a>
+              <a href="https://neens-screens.neocities.org/">Nina's Website!</a>
+          </div>
+      </nav>
 
+    <!-- Left scrolling weather banner -->
     <div class="sticker"> 
       <marquee behavior="scroll" direction="left">
         <div id="weather-info">
@@ -226,6 +237,7 @@
       </marquee>
     </div>
 
+    <!-- Integrating Javascript for implementing weather banner -->
     <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
     <script src= "https://momentjs.com/downloads/moment.min.js">
 	  </script>
