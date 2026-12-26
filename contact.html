@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en-NZ">
+  <head>
+    <title>Ned's Place</title>
+
+    <link rel="icon" type="image/x-icon" href="/images/favicon.ico">
+    <link rel="stylesheet" type="text/css" href="/weather-widget/css/weather-widget.css?v=2">
+
+    <style>
+
+      * {
+        box-sizing: border-box;
+      }
+    
+      /* Padding top right bottom left */
+      body {
+        margin: 0;
+        padding: 75px 225px 75px 225px;
+        background-color:black; 
+        background-size: 550px 550px, 350px 350px, 250px 250px, 150px 150px;
+        background-position: 6% 12%, 14% 78%, 34% 38%, 42% 85%, 68% 54%, 88% 22%, 92% 76%;
+        animation: flash 1.75s ease infinite;
+      }
+
+      img {
+        vertical-align: middle;
+          }
+
+      .column {
+        background:rgb(120,160,120);
+        width: 50%; 
+        float:center;
+        padding: 20px;
+      }
+
+      /* Radius clockwise */
+      .banner {
+        width: 100%;
+        height: 130px;
+        background: whitesmoke;
+        border-radius: 20px 20px 0 0;
+        display: flex;
+        align-items: center;
+      }
+
+      .site-name {
+        font-family: 'Trebuchet MS', sans-serif;
+        font-size: 40px;
+        color:black;
+        letter-spacing: 2px;
+      }
+
+      /* class for dino */
+      .apples {
+        float: left;
+        /* Add padding on right to space out title */
+        padding: 0 35px 0 35px;
+        }
+
+      .navigation {
+        background: rgb(120,160,120);
+        border-top: 5px solid black;
+        border-bottom: 5px solid black;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        padding: 0 8px;
+      }
+
+      .navi-link {
+        font: italic 11px 'Trebuchet MS', sans-serif, monospace;
+        line-height: 28px;
+        padding-right: 15px;
+        letter-spacing: 2px;
+        color: black;
+        white-space: nowrap;
+      }
+
+      .sticker{
+        width: 100%;
+        height: 28px;
+        background: whitesmoke;
+        border-bottom: 5px solid black;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        padding: 3px 0 0 0;
+      }
+      
+      .section{
+        margin:0;
+        padding:0;
+        color:whitesmoke;
+        font-family: 'Trebuchet MS', sans-serif;
+        font-size: 16px;
+      }
+      
+      #date {
+        display:inline;
+        padding: 5px;
+        font-size: 14px;
+        font-family: 'Trebuchet MS', sans-serif;
+      }
+      
+      #city-name {
+        display:inline;
+        padding: 5px;
+        font-size: 14px;
+        font-family: 'Trebuchet MS', sans-serif;
+      }
+
+      #icon {
+        display:inline;
+        padding: 5px;
+        font-size: 14px;
+        font-family: 'Trebuchet MS', sans-serif;
+      }
+
+      #weather-icon {
+        height: 28px;
+      }
+
+      #temperature {
+        display:inline;
+        padding: 5px;
+        font-size: 14px;
+        font-family: 'Trebuchet MS', sans-serif;
+      }
+
+      #wind-speed {
+        display:inline;
+        padding: 5px;
+        font-size: 14px;
+        font-family: 'Trebuchet MS', sans-serif;
+      }
+
+      @keyframes flash {
+        0% {
+            background-image:
+              radial-gradient(rgb(120,160,12), rgba(120,160,120,.2) 2px, transparent 40px),
+              radial-gradient(rgb(120,160,12), rgba(120,160,120,.15) 1px, transparent 30px),
+              radial-gradient(rgb(120,160,12), rgba(120,160,120,.1) 2px, transparent 40px),
+              radial-gradient(rgba(120,160,120,.4), rgba(120,160,120,.1) 0.5px, transparent 25px),
+              radial-gradient(rgb(120,160,12), rgba(120,160,120,.15) 1px, transparent 30px),
+              radial-gradient(rgb(120,160,12), rgba(120,160,120,.1) 2px, transparent 40px),
+              radial-gradient(rgba(120,160,120,.4), rgba(120,160,120,.1) 0.5px, transparent 25px);
+        }
+        25% {
+            background-image:
+              radial-gradient(rgb(120,160,12), rgba(120,160,120,.2) 1.5px, transparent 35px),
+              radial-gradient(rgb(120,160,12), rgba(120,160,120,.15) 0.5px, transparent 25px),
+              radial-gradient(rgb(120,160,12), rgba(120,160,120,.1) 1.5px, transparent 35px),
+              radial-gradient(rgba(120,160,120,.4), rgba(120,160,120,.1) 1px, transparent 30px),
+              radial-gradient(rgb(120,160,12), rgba(120,160,120,.15) 0.5px, transparent 25px),
+              radial-gradient(rgb(120,160,12), rgba(120,160,120,.1) 1.5px, transparent 35px),
+              radial-gradient(rgba(120,160,120,.4), rgba(120,160,120,.1) 1px, transparent 30px);
+        }
+        50% {
+            background-image:
+              radial-gradient(rgb(120,160,12), rgba(120,160,120,.2) 1px, transparent 30px),
+              radial-gradient(rgb(120,160,12), rgba(120,160,120,.15) 1px, transparent 30px),
+              radial-gradient(rgb(120,160,12), rgba(120,160,120,.1) 1px, transparent 30px),
+              radial-gradient(rgba(120,160,120,.4), rgba(120,160,120,.1) 1.5px, transparent 35px),
+              radial-gradient(rgb(120,160,12), rgba(120,160,120,.15) 1px, transparent 30px),
+              radial-gradient(rgb(120,160,12), rgba(120,160,120,.1) 1px, transparent 30px),
+              radial-gradient(rgba(120,160,120,.4), rgba(120,160,120,.1) 1.5px, transparent 35px);
+        }
+        75% {
+            background-image:
+              radial-gradient(rgb(120,160,12), rgba(255,255,255,.2) 1.5px, transparent 35px),
+              radial-gradient(rgb(120,160,12), rgba(255,255,255,.15) 1.5px, transparent 35px),
+              radial-gradient(rgb(120,160,12), rgba(255,255,255,.1) 1.5px, transparent 35px),
+              radial-gradient(rgba(255,255,255,.4), rgba(255,255,255,.1) 1px, transparent 30px),
+              radial-gradient(rgb(120,160,12), rgba(255,255,255,.15) 1.5px, transparent 35px),
+              radial-gradient(rgb(120,160,12), rgba(255,255,255,.1) 1.5px, transparent 35px),
+              radial-gradient(rgba(255,255,255,.4), rgba(255,255,255,.1) 1px, transparent 30px);
+        }
+        100% {
+              background-image:
+                radial-gradient(rgb(120,160,12), rgba(255,255,255,.2) 2px, transparent 40px),
+                radial-gradient(rgb(120,160,12), rgba(255,255,255,.15) 1px, transparent 30px),
+                radial-gradient(rgb(120,160,12), rgba(255,255,255,.1) 2px, transparent 40px),
+                radial-gradient(rgba(255,255,255,.4), rgba(255,255,255,.1) 0.5px, transparent 25px),
+                radial-gradient(rgb(120,160,12), rgba(255,255,255,.15) 1px, transparent 30px),
+                radial-gradient(rgb(120,160,12), rgba(255,255,255,.1) 2px, transparent 40px),
+                radial-gradient(rgba(255,255,255,.4), rgba(255,255,255,.1) 0.5px, transparent 25px);
+          }
+      } 
+      
+      /* Padding top right bottom left */
+      .main {
+        display: grid;
+        grid-template-columns: 1fr;
+        background:rgb(120,160,120);
+        border-radius: 0 0 20px 20px;
+        padding: 0 0 10px 20px;
+      }
+    
+    </style>    
+  </head>
+  
+  <body>
+
+    <div class="layout">
+
+      <header></header>
+
+      <!-- Title banner -->
+      <div class="banner">
+        <a href="https://eddyn.nz/"><img class="apples" src="images/dino.png" alt="Stegosaur loves apples" height="90"></a>
+        <h1 class="site-name">Welcome to my website!</h1>
+      </div>
+
+      <!-- Navigation bar for external links -->
+      <nav class="navigation">
+          <div class="navi-link">
+              <a href="https://neens-screens.neocities.org/">Nina's Website!</a>
+          </div>
+      </nav>
+
+      <!-- Left scrolling weather banner -->
+      <div class="sticker"> 
+        <marquee behavior="scroll" direction="left">
+          <div id="weather-info">
+            <div id="date"></div>
+            <div style="font-size: 14px; display:inline;">•</div>
+            <div id="city-name"></div>
+            <div style="font-size: 14px; display:inline;">•</div>
+            <div id="icon"><img id="weather-icon" src=""></div>
+            <div style="font-size: 14px; display:inline;">•</div>
+            <div id="temperature"></div>
+            <div style="font-size: 14px; display:inline;">•</div>
+            <div id="wind-speed"></div>
+          </div>
+        </marquee>
+      </div>
+
+      <main class="main">
+
+        <div class="section">
+        
+          <h2>My name – An introduction</h2>
+          <p>Thanks for visiting the homepage of my website.<br></p>
+
+        </div>
+      </main>
+
+      <!-- Integrating Javascript for implementing weather banner -->
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src= "https://momentjs.com/downloads/moment.min.js">
+	  </script>
+	  <script src="weather-script.js"></script>
+    </div>
+  </body>
+  
+</html>
