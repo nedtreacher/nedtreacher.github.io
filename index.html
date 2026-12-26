@@ -57,18 +57,14 @@
         padding: 0 35px 0 35px;
         }
 
-      .navigation {
-        background: rgb(120,160,120);
+      #menu {
         border-top: 5px solid black;
         border-bottom: 5px solid black;
         display: flex;
-        justify-content: center;
-        align-items: center;
         padding: 0 8px;
       }
 
       .navi-link {
-        font: italic 11px 'Trebuchet MS', sans-serif, monospace;
         line-height: 28px;
         padding-right: 15px;
         letter-spacing: 2px;
@@ -211,12 +207,8 @@
         <h1 class="site-name">Welcome to my website!</h1>
       </div>
 
-      <!-- Navigation bar for external links -->
-      <nav class="navigation">
-          <div class="navi-link">
-              <a href="https://neens-screens.neocities.org/">Nina's Website!</a>
-          </div>
-      </nav>
+      <!-- Dropdown menu-->
+      <div id="menu"><div class="loadMenu"></div></div>
 
       <!-- Left scrolling weather banner -->
       <div class="sticker"> 
@@ -250,6 +242,9 @@
     <script src= "https://momentjs.com/downloads/moment.min.js">
 	  </script>
 	  <script src="weather-script.js"></script>
+    <script src="drop-down-script.js"></script>
+
+
     </div>
   </body>
   
