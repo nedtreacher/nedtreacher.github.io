@@ -21,7 +21,6 @@
             equalElements:true,
             rounding:false,
             items:[
-                {"t":"Home","i":"","e":"https://eddyn.nz/"},
                 {"t":"Personal","i":"","e":[{"t":"Writing","i":"","e":""},{"t":"Genealogy","i":"","e":""}]},
                 {"t":"Professional","i":"","e":[{"t":"Research","i":"","e":""},{"t":"Commercialisation","i":"","e":""}]},
                 {"t":"About","i":"","e":"https://eddyn.nz/about"},
