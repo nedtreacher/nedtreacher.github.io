@@ -50,10 +50,6 @@
         letter-spacing: 2px;
       }
 
-      .link{
-        cursor: pointer;
-      }
-
       /* class for dino */
       .apples {
         float: left;
@@ -61,22 +57,27 @@
         padding: 0 35px 0 35px;
       }
 
-      /* Tooltip text */
-      .tooltiptext {
-        display: none; /* Hidden by default */
-        background-color: none;
-        color:black;
-        text-align: center;
-        padding: 5px 0;
-        position: absolute;
-        z-index: 100; /* Ensure tooltip is displayed above content */
-      }
-
       /* Show the tooltip text on hover */
       .link:hover .tooltiptext {
         display: block;
       }
-      
+
+      /* Tooltip text */
+      .tooltiptext {
+        display: none; /* Hidden by default */
+        background: #C8C8C8;
+        margin-left: 28px;
+        padding: 10px;
+        position: absolute;
+        z-index: 1000;
+        width:200px;
+        height:100px; /* Ensure tooltip is displayed above content */
+      }
+
+      .link{
+        margin:100px;
+      }
+
       /* Padding top right bottom left */
       .weather-info{
         width: 100%;

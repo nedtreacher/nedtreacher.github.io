@@ -1,6 +1,6 @@
 var tooltip = document.querySelectorAll('.tooltiptext');
 
-(document.addEventListener('mousemove', fn, false));
+document.addEventListener('mousemove', fn, false);
 
 function fn(e) {
     for (var i=tooltip.length; i--;) {
