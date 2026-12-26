@@ -17,7 +17,7 @@
             borderStyle:"none",
             borderColor:"#d4d4d4",
             xPadding:7,
-            yPadding:3,
+            yPadding:0,
             equalElements:true,
             rounding:false,
             items:[
