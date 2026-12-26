@@ -16,8 +16,6 @@
             borderWidth:1,
             borderStyle:"none",
             borderColor:"#d4d4d4",
-            xPadding:7,
-            yPadding:0,
             equalElements:true,
             rounding:false,
             items:[
