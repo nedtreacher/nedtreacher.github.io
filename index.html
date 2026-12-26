@@ -96,21 +96,18 @@
       }
       
       #date {
-        display:inline;
         padding: 5px;
         font-size: 14px;
         font-family: 'Trebuchet MS', sans-serif;
       }
       
       #city-name {
-        display:inline;
         padding: 5px;
         font-size: 14px;
         font-family: 'Trebuchet MS', sans-serif;
       }
 
       #icon {
-        display:inline;
         padding: 5px;
         font-size: 14px;
         font-family: 'Trebuchet MS', sans-serif;
@@ -121,14 +118,12 @@
       }
 
       #temperature {
-        display:inline;
         padding: 5px;
         font-size: 14px;
         font-family: 'Trebuchet MS', sans-serif;
       }
 
       #wind-speed {
-        display:inline;
         padding: 5px;
         font-size: 14px;
         font-family: 'Trebuchet MS', sans-serif;
@@ -222,17 +217,17 @@
       <!-- Left scrolling weather banner -->
       <div class="sticker"> 
         <marquee behavior="scroll" direction="left">
-          <div id="weather-info">
-            <div id="date"></div>
-            <div style="font-size: 14px; display:inline;">•</div>
-            <div id="city-name"></div>
-            <div style="font-size: 14px; display:inline;">•</div>
-            <div id="icon"><img id="weather-icon" src=""></div>
-            <div style="font-size: 14px; display:inline;">•</div>
-            <div id="temperature"></div>
-            <div style="font-size: 14px; display:inline;">•</div>
-            <div id="wind-speed"></div>
-          </div>
+          <ul>
+            <li><div id="date"></div></li>
+            <li><div style="font-size: 14px;">•</div></li>
+            <li><div id="city-name"></div></li>
+            <li><div style="font-size: 14px;">•</div></li>
+            <li><div id="icon"><img id="weather-icon" src=""></div></li>
+            <li><div style="font-size: 14px;">•</div></li>
+            <li><div id="temperature"></div></li>
+            <li><div style="font-size: 14px;">•</div></li>
+            <li><div id="wind-speed"></div></li>
+          </ul>
         </marquee>
       </div>
 
