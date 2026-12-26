@@ -57,26 +57,6 @@
         padding: 0 35px 0 35px;
       }
 
-      /* Show the tooltip text on hover */
-      .link:hover .tooltiptext {
-        display: block;
-      }
-
-      /* Tooltip text */
-      .tooltiptext {
-        display: none; /* Hidden by default */
-        margin-left: 28px;
-        padding: 10px;
-        position: absolute;
-        z-index: 1000;
-        width:200px;
-        height:100px; /* Ensure tooltip is displayed above content */
-      }
-
-      .link{
-        cursor: pointer;
-      }
-
       /* Padding top right bottom left */
       .weather-info{
         width: 100%;
@@ -217,7 +197,7 @@
 
       <!-- Title banner -->
       <div class="banner">
-        <a class="link" href="https://eddyn.nz/"><img class="apples" src="images/dino.png" alt="Back to home" height="90"><span class="tooltiptext">Back to home!</span></a>
+        <a class="link" href="https://eddyn.nz/"><img class="apples" src="images/dino.png" alt="Back to home" title="Back to home!" height="90"></a>
         <h1 class="site-name">Welcome to my website!</h1>
       </div>
 
