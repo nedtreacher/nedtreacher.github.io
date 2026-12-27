@@ -22,7 +22,7 @@
             rounding:false,
             items:[
                 {"t":"Home","i":"","e":"https://eddyn.nz/"},
-                {"t":"Projects","i":"","e":[{"t":"Writing","i":"","e":""},{"t":"Genealogy","i":"","e":""},{"t":"Research","i":"","e":""}]},
+                {"t":"My Projects","i":"","e":[{"t":"Writing","i":"","e":""},{"t":"Genealogy","i":"","e":""},{"t":"Research","i":"","e":""}]},
                 {"t":"About","i":"","e":"https://eddyn.nz/about"},
                 {"t":"Contact","i":"","e":"https://eddyn.nz/contact"}]
             })};
