@@ -32,6 +32,21 @@
         width:100%;
       }
 
+      /* Controls all unordered lists */    
+      ul {
+        margin: 0;
+      }
+      ul.dashed {
+        list-style-type: none;
+      }
+      ul.dashed > li {
+        text-indent: -5px;
+      }
+      ul.dashed > li:before {
+        content: "-";
+        text-indent: -5px;
+      }
+
       .column {
         background:rgb(120,160,120);
         width: 50%; 
@@ -262,13 +277,14 @@
         
           <p><i>Note: as of Dec 2026, this site is still under construction (!).</i><br></p>
           <h3>Resources used:</h3>
-            - The site is free-hosted on GitHub Pages, and uses a mix of HTML5, CSS3 and JavaScript.
-            - Background is adapted from the "Starry Night" CSS code available via the following link: https://projects.verou.me/css3patterns/.
-            - Local weather information and icon are provided by https://openweathermap.org/ via an API key.
-            - Drop-down menu HTML/CSS/Javascript code created using https://dropdownmenugenerator.github.io/.
-            - Stegosaurus icon adapted by Nina &#10084; from a design originally used on stationary produced by Daiso Industries Ltd. Co.
-            - Favicon is a one shilling postage stamp from 1935 depicting a Tūī bird.
-
+            <ul class="dashed">
+              <li>The site is free-hosted on GitHub Pages, and uses a mix of HTML5, CSS3 and JavaScript.</li>
+              <li>Background is adapted from the "Starry Night" CSS code available via the following link: https://projects.verou.me/css3patterns/.</li>
+              <li>Local weather information and icon are provided by https://openweathermap.org/ via an API key.</li>
+              <li>Drop-down menu HTML/CSS/Javascript code created using https://dropdownmenugenerator.github.io/.</li>
+              <li>Stegosaurus icon adapted by Nina &#10084; from a design originally used on stationary produced by Daiso Industries Ltd. Co.</li>
+              <li>Favicon is a one shilling postage stamp from 1935 depicting a Tūī bird.</li>
+            </ul>
 
         </div>
       </main>
