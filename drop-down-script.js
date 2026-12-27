@@ -22,6 +22,7 @@
             rounding:false,
             items:[
                 {"t":"Home","i":"","e":"https://eddyn.nz/"},
+                {"t":"Blog","i":"","e":"https://eddyn.nz/"},
                 {"t":"My Projects","i":"","e":[{"t":"Writing","i":"","e":""},{"t":"Genealogy","i":"","e":""},{"t":"Research","i":"","e":""}]},
                 {"t":"About","i":"","e":"https://eddyn.nz/about"},
                 {"t":"Contact","i":"","e":"https://eddyn.nz/contact"}]
