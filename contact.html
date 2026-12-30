@@ -330,8 +330,8 @@
             <form action="action_page.php">
 
               <!-- Placeholder is what shows up before typing in input box -->
-              <input type="text" id="name" name="name" placeholder="Nickname">
-              <input type="text" id="email" name="email" placeholder="Email">
+              <input type="text" id="name" name="name" placeholder="Nickname" required>
+              <input type="text" id="email" name="email" placeholder="Email" required>
               <input type="text" id="starsign" name="starsign" placeholder="Star sign">
 
               <select id="continent" name="continent">
@@ -345,7 +345,7 @@
                 <option value="Unaffiliated">Unaffiliated</option>
               </select>
 
-              <textarea id="subject" name="subject" placeholder="Say hi!" style="height:200px"></textarea>
+              <textarea id="subject" name="subject" placeholder="Say hi!" style="height:200px" required></textarea>
 
               <input type="submit" value="Submit">
 
