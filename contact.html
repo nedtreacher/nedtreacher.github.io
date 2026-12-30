@@ -391,9 +391,13 @@
       )
     </script>
 
+
+    <!-- Responsive contact form button -->
     <script>
     function myFunction() {
-      document.getElementById("send_button").setAttribute("value", "Sent!");
+      const element = document.getElementById("send_button").
+      element.setAttribute("value", "Sent!");
+      element.disabled = true;
     }
     </script>
 
