@@ -362,18 +362,20 @@
 
               <textarea id="comment" name="comment" placeholder="Say hi!" style="height:200px" maxlength="1000"></textarea>
 
-              <input id="send_button" onclick="button_press()"  type="submit" value="Send">
+              <input id="button" type="submit" value="Send">
 
             </form>
           </div>
 
       </main>
 
-    <!-- Integrating Javascript for implementing weather banner -->
+    
+    <!-- Use jQuery and MomentJS -->
     <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
-    <script src= "https://momentjs.com/downloads/moment.min.js">
-	  </script>
-	  <script src="weather-script.js"></script>
+    <script src= "https://momentjs.com/downloads/moment.min.js"></script>
+	  
+    <!-- Integrating Javascript for implementing weather banner -->
+    <script src="weather-script.js"></script>
     <script src="drop-down-script.js"></script>
 
     <!-- Integrating Javascript for implementing contact form -->
@@ -392,21 +394,15 @@
     </script>
 
 
-    <!-- Responsive contact form button -->
+    <!-- Disable contact form button after one press -->
     <script>
-    function button_press() {
-      document.getElementById("send_button").setAttribute("value", "Sent!");
-      document.getElementById("send_button").setAttribute("style", "background-color: #364835");
-      document.getElementById("send_button").setAttribute("triggered","triggered");
-
-      if (document.getElementById("myInput").triggered === true) {
-          document.getElementById("send_button").setAttribute("disabled","disabled");
-      }
-    }
-    
+    $('input[type=submit]').one('submit', function() {
+      $(this).attr('disabled','disabled');
+    });
     </script>
 
     </div>
   </body>
   
 </html>
+
