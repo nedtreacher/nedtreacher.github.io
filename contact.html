@@ -337,7 +337,7 @@
       <main class="main">
 
         <div class="container">
-            <form name="contact-form">
+            <form id="contact-form" name="contact-form">
 
               <!-- Specify the sheet that you want to store the submissions in -->
               <input type="hidden" name="sheet_name" value="Sheet1" />
@@ -400,6 +400,18 @@
       document.getElementById("button").setAttribute("value", "Sent!");
       document.getElementById("button").setAttribute("style", "background-color: #364835");
     }
+
+     $("#contact-form").submit(function (e) {
+      // Check if we have submitted before
+      if ( $("#button").attr('attempted') == 'true' ) {
+        //stop submitting the form because we have already clicked submit.
+        e.preventDefault();
+      }
+      else {
+        $("#submit-btn").attr("attempted", 'true');
+      }
+    });
+
     </script>
 
     </div>
