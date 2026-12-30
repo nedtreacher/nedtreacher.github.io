@@ -41,6 +41,7 @@
         margin-bottom: 16px; /* Bottom margin */
         resize: vertical; /* Allow the user to vertically resize the textarea (not horizontally) */
         font-family: 'Trebuchet MS', sans-serif;
+        font-size: 16px;
       }
 
       /* Style the submit button with a specific background color etc */
@@ -52,6 +53,7 @@
         border-radius: 4px;
         cursor: pointer;
         font-family: 'Trebuchet MS', sans-serif;
+        font-size: 16px;
       }
 
       /* When moving the mouse over the submit button, add a darker green color */
@@ -294,16 +296,12 @@
         <div class="container">
             <form action="action_page.php">
 
-              <label for="name">Nickname</label>
-              <input type="text" id="name" name="name" placeholder="Nickname...">
+              <input type="text" id="name" name="name" placeholder="Nickname">
 
-              <label for="email">Email</label>
-              <input type="text" id="email" name="email" placeholder="Email...">
+              <input type="text" id="email" name="email" placeholder="Email">
 
-              <label for="starsign">Star Sign</label>
-              <input type="text" id="starsign" name="starsign" placeholder="Star sign...">
+              <input type="text" id="starsign" name="starsign" placeholder="Star sign">
 
-              <label for="continent">Continent</label>
               <select id="continent" name="continent">
                 <option value="Zealandia">Zealandia</option>
                 <option value="Australia">Australia</option>
@@ -313,7 +311,6 @@
                 <option value="Unaffiliated">Unaffiliated</option>
               </select>
 
-              <label for="subject">Subject</label>
               <textarea id="subject" name="subject" placeholder="Say hi!" style="height:200px"></textarea>
 
               <input type="submit" value="Submit">
