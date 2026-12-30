@@ -341,7 +341,7 @@
               <input type="text" id="name" name="name"  placeholder="Nickname" maxlength="50" autocomplete="off" required>
               <input type="text" id="email" name="email" placeholder="Email" maxlength="50" autocomplete="off" required>
               <input type="text" id="starsign" name="starsign" autocomplete="off" placeholder="Star sign" maxlength="50">
-              <input type="text" name="mobile_number" class="important" autocomplete="off" placeholder="Birthday">
+              <input type="text" name="mobile_number" class="important" autocomplete="off" placeholder="Mobile Number">
               
               <select id="continent" name="continent">
                 <!-- Selected means option pre-selected when page loaded -->
@@ -356,7 +356,7 @@
 
               <textarea id="comment" name="comment" placeholder="Say hi!" style="height:200px" maxlength="1000"></textarea>
 
-              <button type="submit">Send</button>
+              <input type="submit" value="Send">
 
             </form>
           </div>
@@ -371,7 +371,7 @@
 
     <!-- Integrating Javascript for implementing contact form -->
     <script>
-      const scriptURL = 'https://script.google.com/macros/s/AKfycbxzuHOPSUPODXfFD2Wp-3VSaOEaEhrx093o_PIYB-ifd2mknLLjgafy_TbYRPgXb-5jGQ/exec'
+      const scriptURL = 'https://script.google.com/macros/s/AKfycbznvenDE7yKXqRZ6--AcdOlfyJDQRTP_K-0-XhnQJWkdAS5TkQ1gqYDEEMkaHlT0tW_Hg/exec'
       const form = document.forms['contact-form']
 
       form.addEventListener('submit', e => {
