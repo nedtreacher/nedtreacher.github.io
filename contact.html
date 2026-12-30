@@ -356,7 +356,7 @@
 
               <textarea id="comment" name="comment" placeholder="Say hi!" style="height:200px" maxlength="1000"></textarea>
 
-              <input type="submit" value="Send">
+              <input onclick="myFunction()" type="submit" value="Send">
 
             </form>
           </div>
@@ -382,6 +382,12 @@
           .catch(error => console.error('Error!', error.message))
           }
       )
+    </script>
+
+    <script>
+    function myFunction() {
+      document.getElementById("demo").innerHTML = "Hello World";
+    }
     </script>
 
 
