@@ -400,8 +400,10 @@
       document.getElementById("button").setAttribute("value", "Sent!");
       document.getElementById("button").setAttribute("style", "background-color: #364835");
     }
+    </script>
 
-    $('#contact-form').one('submit', function() {
+    <script>
+    $('#button').one('submit', function() {
       $(this).find('input[type="submit"]').attr('disabled', 'disabled');});
     </script>
 
