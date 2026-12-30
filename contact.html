@@ -356,12 +356,11 @@
 
               <textarea id="comment" name="comment" placeholder="Say hi!" style="height:200px" maxlength="1000"></textarea>
 
-              <input onclick="myFunction()" type="submit" value="Send">
+              <input id="send_button" onclick="myFunction()" type="submit" value="Send">
 
             </form>
           </div>
 
-          <p id="demo"></p>
       </main>
 
     <!-- Integrating Javascript for implementing weather banner -->
@@ -388,10 +387,9 @@
 
     <script>
     function myFunction() {
-      document.getElementById("demo").innerHTML = "Hello World";
+      document.getElementById("send_button").setAttribute("value", "Sent!");
     }
     </script>
-
 
     </div>
   </body>
