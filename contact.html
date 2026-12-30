@@ -382,17 +382,31 @@
     <script>
       const scriptURL = 'https://script.google.com/macros/s/AKfycbzV5fhqBBNhebYWcgg98ZsA8SYEINqVTyn-zhdVlMue7OlglzUqxJ-6X_X3viS68U366w/exec'
       const form = document.forms["contact-form"]
+      const button = document.querySelector('#button');
+      
+      form.addEventListener('submit', e => {
+        e.preventDefault();
+        <!-- Disable contact form button after one press -->
+        button.disabled = true;
+        fetch(scriptURL, { method: 'POST', body: new FormData(form) })
+        .then(response => response.json())
+        .then(response => console.log('Success!', response))
+        .catch(error => console.error('Error!', error.message))
+        }
+      )
+
+    </script>
+    
+    <script>  
+
+      <!-- Change button style after button press -->
+      function change_style() {
+        document.getElementById("button").setAttribute("value", "Sent!");
+        document.getElementById("button").setAttribute("style", "color: whitesmoke", "background-color: #364835"y);
+      }
+
     </script>
 
-
-    <!-- Disable contact form button after one press -->
-    <script>
-    function change_style() {
-      document.getElementById("button").setAttribute("value", "Sent!");
-      document.getElementById("button").setAttribute("style", "color: whitesmoke", "background-color: #364835");
-    }
-
-    </script>
 
     </div>
   </body>
