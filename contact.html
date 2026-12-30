@@ -362,7 +362,7 @@
 
               <textarea id="comment" name="comment" placeholder="Say hi!" style="height:200px" maxlength="1000"></textarea>
 
-              <input id="send_button" onclick="myFunction()" type="submit" value="Send">
+              <input id="send_button" onclick="button_press()" onkeyup="button_release()" type="submit" value="Send">
 
             </form>
           </div>
@@ -394,10 +394,15 @@
 
     <!-- Responsive contact form button -->
     <script>
-    function myFunction() {
+    function button_press() {
       document.getElementById("send_button").setAttribute("value", "Sent!");
       document.getElementById("send_button").setAttribute("style", "background-color: #364835");
     }
+    
+    function button_release() {
+      document.getElementById("send_button").setAttribute("disabled", true);
+    }
+    
     </script>
 
     </div>
