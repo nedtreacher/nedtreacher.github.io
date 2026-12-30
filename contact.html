@@ -69,7 +69,7 @@
         background-color: #364835;
       }
 
-      /* When moving the mouse over the submit button, add a darker green color */
+      /* When clicking the button, change colour */
       input[type=submit]:active {
         color: black;
         background-color: rgb(246,220,112);
@@ -337,7 +337,7 @@
       <main class="main">
 
         <div class="container">
-            <form id="contact-form" name="contact-form">
+            <form name="contact-form">
 
               <!-- Specify the sheet that you want to store the submissions in -->
               <input type="hidden" name="sheet_name" value="Sheet1" />
@@ -381,16 +381,7 @@
     <!-- Integrating Javascript for implementing contact form -->
     <script>
       const scriptURL = 'https://script.google.com/macros/s/AKfycbzV5fhqBBNhebYWcgg98ZsA8SYEINqVTyn-zhdVlMue7OlglzUqxJ-6X_X3viS68U366w/exec'
-      const form = document.forms['contact-form']
-
-      form.addEventListener('submit', e => {
-        e.preventDefault()
-        fetch(scriptURL, { method: 'POST', body: new FormData(form) })
-          .then(response => response.json())
-          .then(response => console.log('Success!', response))
-          .catch(error => console.error('Error!', error.message))
-          }
-      )
+      const form = document.forms["contact-form"]
     </script>
 
 
@@ -398,19 +389,8 @@
     <script>
     function change_style() {
       document.getElementById("button").setAttribute("value", "Sent!");
-      document.getElementById("button").setAttribute("style", "background-color: #364835");
+      document.getElementById("button").setAttribute("style", "color: whitesmoke", "background-color: #364835");
     }
-
-     $("#contact-form").submit(function (e) {
-      // Check if we have submitted before
-      if ( $("#button").attr('attempted') == 'true' ) {
-        //stop submitting the form because we have already clicked submit.
-        e.preventDefault();
-      }
-      else {
-        $("#submit-btn").attr("attempted", 'true');
-      }
-    });
 
     </script>
 
