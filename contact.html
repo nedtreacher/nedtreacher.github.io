@@ -340,12 +340,12 @@
             <form action="action_page.php" method="post">
 
               <!-- Placeholder is what shows up before typing in input box -->
-              <input type="text" id="name" value="<?= $inputs['name'] ?? '' ?>" name="name"  placeholder="Nickname" autocomplete="off" required>
-              <input type="text" id="email" value="<?= $inputs['email'] ?? '' ?>" name="email" placeholder="Email" autocomplete="off" required>
-              <input type="text" id="starsign" name="starsign" value="<?= $inputs['starsign'] ?? '' ?>" autocomplete="off" placeholder="Star sign">
+              <input type="text" id="name" name="name"  placeholder="Nickname" autocomplete="off" required>
+              <input type="text" id="email"  name="email" placeholder="Email" autocomplete="off" required>
+              <input type="text" id="starsign" name="starsign" autocomplete="off" placeholder="Star sign">
               <input type="text" name="birthday" class="important" autocomplete="off" placeholder="Birthday">
 
-              <select id="continent" name="continent" value="<?= $inputs['continent'] ?? '' ?>">
+              <select id="continent" name="continent">
                 <!-- Selected means option pre-selected when page loaded -->
                 <option value="" disabled selected>Continent</option>
                 <option value="Zealandia">Zealandia</option>
@@ -356,7 +356,7 @@
                 <option value="Unaffiliated">Unaffiliated</option>
               </select>
 
-              <textarea id="comment" name="comment" name="continent" value="<?= $inputs['comment'] ?? '' ?>" placeholder="Say hi!" style="height:200px" required></textarea>
+              <textarea id="comment" name="comment" placeholder="Say hi!" style="height:200px" required></textarea>
 
               <input type="submit" value="Submit">
 
