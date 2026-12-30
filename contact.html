@@ -32,6 +32,38 @@
         width:100%;
       }
 
+      /* Style inputs with type="text", select elements and textareas */
+      input[type=text], select, textarea {
+        width: 100%; /* Full width */
+        padding: 12px; /* Some padding */
+        box-sizing: border-box; /* Make sure that padding and width stays in place */
+        margin-top: 6px; /* Add a top margin */
+        margin-bottom: 16px; /* Bottom margin */
+        resize: vertical /* Allow the user to vertically resize the textarea (not horizontally) */
+      }
+
+      /* Style the submit button with a specific background color etc */
+      input[type=submit] {
+        background-color: #04AA6D;
+        color: white;
+        padding: 12px 20px;
+        border: none;
+        border-radius: 4px;
+        cursor: pointer;
+      }
+
+      /* When moving the mouse over the submit button, add a darker green color */
+      input[type=submit]:hover {
+        background-color: #45a049;
+      }
+
+      /* Add a background color and some padding around the form */
+      .container {
+        border-radius: 5px;
+        background-color: #f2f2f2;
+        padding: 20px;
+      }
+
       .column {
         background:rgb(120,160,120);
         width: 50%; 
@@ -233,7 +265,7 @@
       <!-- Title banner -->
       <div class="banner">
         <a href="https://eddyn.nz/"><img class="apples" src="images/dino.png" alt="Back to home" title="Back to home!" height="90"></a>
-        <h1 class="site-name">Say hi - get in touch! &#128075;</h1>
+        <h1 class="site-name">Say hi - get in touch! &#128236;</h1>
       </div>
 
       <!-- Dropdown menu-->
@@ -258,9 +290,35 @@
 
       <main class="main">
 
-        <div class="section">
-        
-        </div>
+        <div class="container">
+            <form action="action_page.php">
+
+              <label for="name">Nickname</label>
+              <input type="text" id="name" name="name" placeholder="Nickname...">
+
+              <label for="email">Email</label>
+              <input type="text" id="email" name="email" placeholder="Email...">
+
+              <label for="starsign">Star Sign</label>
+              <input type="text" id="starsign" name="starsign" placeholder="Star sign...">
+
+              <label for="continent">Continent</label>
+              <select id="continent" name="continent">
+                <option value="Zealandia">Zealandia</option>
+                <option value="Australia">Australia</option>
+                <option value="Afroeurasia">Afroeurasia</option>
+                <option value="America">America</option>
+                <option value="Antartica">Antartica</option>
+                <option value="Unaffiliated">Unaffiliated</option>
+              </select>
+
+              <label for="subject">Subject</label>
+              <textarea id="subject" name="subject" placeholder="Say hi!" style="height:200px"></textarea>
+
+              <input type="submit" value="Submit">
+
+            </form>
+          </div>
       </main>
 
       <!-- Integrating Javascript for implementing weather banner -->
