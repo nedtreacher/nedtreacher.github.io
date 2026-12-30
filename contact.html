@@ -330,12 +330,6 @@
 
       <main class="main">
 
-        <?php if (isset($success_message)) : ?>
-        <div class="alert alert-success">
-            <?= $success_message ?>
-        </div>
-        <?php endif ?>
-
         <div class="container">
             <form name="contact-form">
 
@@ -362,7 +356,7 @@
 
               <textarea id="comment" name="comment" placeholder="Say hi!" style="height:200px" maxlength="1000"></textarea>
 
-              <input type="submit" value="Send">
+              <button type="submit">Send</button>
 
             </form>
           </div>
