@@ -362,7 +362,7 @@
 
               <textarea id="comment" name="comment" placeholder="Say hi!" style="height:200px" maxlength="1000"></textarea>
 
-              <input id="button" type="submit" value="Send">
+              <input id="button" onclick="change_style()" type="submit" value="Send">
 
             </form>
           </div>
@@ -399,6 +399,11 @@
     $('input[type=submit]').one('submit', function() {
       $(this).attr('disabled','disabled');
     });
+
+    function change_style() {
+      document.getElementById("send_button").setAttribute("value", "Sent!");
+      document.getElementById("send_button").setAttribute("style", "background-color: #364835");
+    }
     </script>
 
     </div>
