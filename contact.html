@@ -362,7 +362,7 @@
 
               <textarea id="comment" name="comment" placeholder="Say hi!" style="height:200px" maxlength="1000"></textarea>
 
-              <input id="send_button" onclick="button_press()" onmouseup="button_release()" type="submit" value="Send">
+              <input id="send_button" onclick="button_press()"  type="submit" value="Send">
 
             </form>
           </div>
@@ -397,10 +397,11 @@
     function button_press() {
       document.getElementById("send_button").setAttribute("value", "Sent!");
       document.getElementById("send_button").setAttribute("style", "background-color: #364835");
-    }
-    
-    function button_release() {
-      document.getElementById("send_button").setAttribute("disabled", true);
+      document.getElementById("send_button").setAttribute("triggered","triggered");
+
+      if (document.getElementById("myInput").triggered === true) {
+          document.getElementById("send_button").setAttribute("disabled","disabled");
+      }
     }
     
     </script>
