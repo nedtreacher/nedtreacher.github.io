@@ -337,14 +337,18 @@
         <?php endif ?>
 
         <div class="container">
-            <form action="action_page.php" method="post">
+            <form name="contact-form">
+
+              <!-- Specify the sheet that you want to store the submissions in -->
+              <input type="hidden" name="sheet_name" value="neds_messages" />
+              <!-- If this hidden input is not present, it defaults to 'Sheet1' -->
 
               <!-- Placeholder is what shows up before typing in input box -->
-              <input type="text" id="name" name="name"  placeholder="Nickname" autocomplete="off" required>
-              <input type="text" id="email"  name="email" placeholder="Email" autocomplete="off" required>
-              <input type="text" id="starsign" name="starsign" autocomplete="off" placeholder="Star sign">
-              <input type="text" name="birthday" class="important" autocomplete="off" placeholder="Birthday">
-
+              <input type="text" id="name" name="name"  placeholder="Nickname" maxlength="50" autocomplete="off" required>
+              <input type="email" id="email" name="email" placeholder="Email" maxlength="50" autocomplete="off" required>
+              <input type="text" id="starsign" name="starsign" autocomplete="off" placeholder="Star sign" maxlength="50">
+              <input type="text" name="mobile_number" class="important" autocomplete="off" placeholder="Birthday">
+              
               <select id="continent" name="continent">
                 <!-- Selected means option pre-selected when page loaded -->
                 <option value="" disabled selected>Continent</option>
@@ -356,21 +360,34 @@
                 <option value="Unaffiliated">Unaffiliated</option>
               </select>
 
-              <textarea id="comment" name="comment" placeholder="Say hi!" style="height:200px" required></textarea>
+              <textarea id="comment" name="comment" placeholder="Say hi!" style="height:200px" maxlength="1000"></textarea>
 
-              <input type="submit" value="Submit">
+              <input type="submit" value="Send">
 
             </form>
           </div>
       </main>
 
-      <!-- Integrating Javascript for implementing weather banner -->
+    <!-- Integrating Javascript for implementing weather banner -->
     <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
     <script src= "https://momentjs.com/downloads/moment.min.js">
 	  </script>
 	  <script src="weather-script.js"></script>
     <script src="drop-down-script.js"></script>
 
+    <!-- Integrating Javascript for implementing contact form -->
+    <script>
+      const scriptURL = 'https://script.google.com/macros/s/AKfycbxzuHOPSUPODXfFD2Wp-3VSaOEaEhrx093o_PIYB-ifd2mknLLjgafy_TbYRPgXb-5jGQ/exec'
+      const form = document.forms['contact-form']
+
+      form.addEventListener('submit', e => {
+        e.preventDefault()
+        fetch(scriptURL, { method: 'POST', body: new FormData(form) })
+          .then(response => response.json())
+          .then(response => console.log('Success!', response))
+          .catch(error => console.error('Error!', error.message))
+      })
+    </script>
 
     </div>
   </body>
