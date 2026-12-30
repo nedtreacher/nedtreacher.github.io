@@ -334,8 +334,8 @@
             <form name="contact-form">
 
               <!-- Specify the sheet that you want to store the submissions in -->
-              <input type="hidden" name="sheet_name" value="neds_messages" />
-              <!-- If this hidden input is not present, it defaults to 'neds_messages' -->
+              <input type="hidden" name="sheet_name" value="Sheet1" />
+              <!-- If this hidden input is not present, it defaults to 'Sheet1' -->
 
               <!-- Placeholder is what shows up before typing in input box -->
               <input type="text" id="name" name="name"  placeholder="Nickname" maxlength="50" autocomplete="off" required>
@@ -374,8 +374,8 @@
       const scriptURL = 'https://script.google.com/macros/s/AKfycbzV5fhqBBNhebYWcgg98ZsA8SYEINqVTyn-zhdVlMue7OlglzUqxJ-6X_X3viS68U366w/exec'
       const form = document.forms['contact-form']
 
-      form.addEventListener('submit', async (event) => {
-        event.preventDefault()
+      form.addEventListener('submit', e => {
+        e.preventDefault()
         fetch(scriptURL, { method: 'POST', body: new FormData(form) })
           .then(response => response.json())
           .then(response => console.log('Success!', response))
