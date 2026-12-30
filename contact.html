@@ -31,6 +31,11 @@
       select {
         width:100%;
       }
+      /* ----- */
+
+      /* ----- */
+      /* Contact form */
+      /* ----- */
 
       /* Style inputs with type="text", select elements and textareas */
       input[type=text], select, textarea {
@@ -38,6 +43,7 @@
         padding: 12px; /* Some padding */
         border: none;
         border-radius: 4px;
+        box-sizing: border-box;
         margin-top: 6px; /* Add a top margin */
         margin-bottom: 16px; /* Bottom margin */
         resize: vertical; /* Allow the user to vertically resize the textarea (not horizontally) */
@@ -52,6 +58,7 @@
         padding: 12px 20px;
         border: none;
         border-radius: 4px;
+        box-sizing: border-box;
         cursor: pointer;
         font-family: 'Trebuchet MS', sans-serif;
         font-size: 16px;
@@ -63,14 +70,18 @@
       }
 
       /* Add a background color and some padding around the form */
-      /* Padding top right bottom left */
+      /* Margin left right top bottom */
       .container {
         background-color: whitesmoke;
         float:center;
-        margin: 16px 20px 10px 20px;
+        margin: 20px 20px 25px 20px;
         border: none;
         border-radius: 10px;
       }
+
+      /* ----- */
+      /* Title slide */
+      /* ----- */
 
       .column {
         background:rgb(120,160,120);
@@ -104,25 +115,10 @@
         padding: 0 35px 0 35px;
       }
 
-      /* Padding top right bottom left */
-      .weather-info{
-        width: 100%;
-        height: 30px;
-        background: whitesmoke;
-        border-bottom: 5px solid black;
-        display: flex;
-        justify-content: center;
-        align-items: center;
-      }
-      
-      .section{
-        margin:0;
-        padding:0;
-        color:whitesmoke;
-        font-family: 'Trebuchet MS', sans-serif;
-        font-size: 16px;
-      }
-      
+      /* ----- */
+      /* Page menu */
+      /* ----- */
+
       .menu-background{
         width: 100%;
         height: 35px;
@@ -147,6 +143,21 @@
         align-items: center;
         font-size: 16px;
         font-family:'Trebuchet MS',sans-serif;
+      }
+
+      /* ----- */
+      /* Weather bar */
+      /* ----- */
+
+      /* Padding top right bottom left */
+      .weather-info{
+        width: 100%;
+        height: 30px;
+        background: whitesmoke;
+        border-bottom: 5px solid black;
+        display: flex;
+        justify-content: center;
+        align-items: center;
       }
 
       #date {
@@ -189,6 +200,10 @@
         font-family: 'Trebuchet MS', sans-serif;
       }
 
+      /* ----- */
+      /* Menu bar animation */
+      /* ----- */
+
       @keyframes dawaj {
         0% {
           transform:rotate(0deg);
@@ -197,6 +212,10 @@
           transform:rotate(360deg);
         }
       }
+
+      /* ----- */
+      /* Background animation */
+      /* ----- */
 
       @keyframes flash {
         0% {
@@ -259,6 +278,14 @@
         background:rgb(120,160,120);
         border-radius: 0 0 20px 20px;
         padding: 0 0 10px 20px;
+      }
+
+      .section{
+        margin:0;
+        padding:0;
+        color:whitesmoke;
+        font-family: 'Trebuchet MS', sans-serif;
+        font-size: 16px;
       }
     
     </style>    
