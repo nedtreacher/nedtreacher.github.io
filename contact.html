@@ -396,10 +396,6 @@
 
     <!-- Disable contact form button after one press -->
     <script>
-    $('input[type=submit]').one('submit', function() {
-      $(this).attr('disabled','disabled');
-    });
-
     function change_style() {
       document.getElementById("send_button").setAttribute("value", "Sent!");
       document.getElementById("send_button").setAttribute("style", "background-color: #364835");
