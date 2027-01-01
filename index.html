@@ -7,16 +7,16 @@
     <link rel="stylesheet" type="text/css" href="/weather-widget/css/weather-widget.css?v=2">
 
     <style>
-
+      
       * {
-        box-sizing: border-box;
+        box-sizing: border-box; /* Make sure that padding and width stays in place */
       }
     
       /* Padding top right bottom left */
       body {
         margin: 0;
         padding: 75px 225px 75px 225px;
-        background-color:black;
+        background-color:black; 
         background-size: 40%;
         animation: flash 2.75s ease infinite;
       }
@@ -30,6 +30,10 @@
       select {
         width:100%;
       }
+
+      /* ----- */
+      /* Title slide */
+      /* ----- */
 
       .column {
         background:rgb(120,160,120);
@@ -63,14 +67,6 @@
         padding: 0 35px 0 35px;
       }
 
-      .section{
-        margin:0;
-        padding:0;
-        color:whitesmoke;
-        font-family: 'Trebuchet MS', sans-serif;
-        font-size: 16px;
-      }
-      
       /* ----- */
       /* Page menu */
       /* ----- */
@@ -156,6 +152,10 @@
         font-family: 'Trebuchet MS', sans-serif;
       }
 
+      /* ----- */
+      /* Menu bar animation */
+      /* ----- */
+
       @keyframes dawaj {
         0% {
           transform:rotate(0deg);
@@ -164,6 +164,10 @@
           transform:rotate(360deg);
         }
       }
+
+      /* ----- */
+      /* Background animation */
+      /* ----- */
 
       @keyframes flash {
         0% {
@@ -225,7 +229,14 @@
         grid-template-columns: 1fr;
         background:rgb(120,160,120);
         border-radius: 0 0 20px 20px;
-        padding: 0 0 10px 20px;
+      }
+
+      .section{
+        margin:0;
+        padding:0;
+        color:whitesmoke;
+        font-family: 'Trebuchet MS', sans-serif;
+        font-size: 16px;
       }
     
     </style>    
