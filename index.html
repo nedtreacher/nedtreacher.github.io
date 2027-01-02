@@ -122,9 +122,9 @@
         }
       }
       
-      @media (min-width: 400px) {
+      @media (min-width: 500px) {
         .weather-info div {
-            animation: none;
+            animation-play-state: paused;
         }
       }
     
@@ -187,12 +187,11 @@
       /* Padding top right bottom left */
       .main {
         margin: 0;
-        padding: 0 35px 0 15px;
+        padding: 0 40px 0 15px;
         display: grid;
         grid-template-columns: 1fr;
         background:rgb(120,160,120);
         border-radius: 0 0 20px 20px;
-        
       }
 
       .section{
@@ -268,14 +267,6 @@
 	  </script>
 	  <script src="weather-script.js"></script>
     <script src="drop-down-script.js"></script>
-    <script>
-      function reset_animation() {
-        var el = document.getElementById('animated');
-        el.style.animation = 'none';
-        el.offsetHeight; /* trigger reflow */
-        el.style.animation = null; 
-      }
-    </script>
 
 
     </div>
