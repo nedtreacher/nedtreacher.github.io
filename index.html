@@ -18,7 +18,7 @@
         margin: 0;
         padding: 75px 185px 75px 185px;
         background-color:black; 
-        background-size: 1000px 700px;
+        background-size: 850px 650px;
         background-image:
               radial-gradient(circle at 11% 96%,rgb(120,160,120), rgba(255,255,255,.2) 2px, transparent 40px),
               radial-gradient(circle at 18% 58%,rgba(120,160,120,.5), rgba(255,255,255,.1) 1px, transparent 25px),
@@ -29,7 +29,7 @@
               radial-gradient(circle at 87% 7%,rgb(120,160,120), rgba(255,255,255,.1) 0px, transparent 20px),
               radial-gradient(circle at 88% 29%,rgb(120,160,120), rgba(255,255,255,.15) 2px, transparent 40px),
               radial-gradient(circle at 10% 39%,rgb(120,160,120), rgba(255,255,255,.15) 2px, transparent 40px),
-              radial-gradient(circle at 9% 12%,rgb(120,160,120), rgba(255,255,255,.2) 2px, transparent 40px),
+              radial-gradient(circle at 21% 12%,rgb(120,160,120), rgba(255,255,255,.2) 2px, transparent 40px),
               radial-gradient(circle at 15% 81%,rgba(120,160,120,.5), rgba(255,255,255,.1) 1px, transparent 25px),
               radial-gradient(circle at 48% 4%,rgb(120,160,120), rgba(255,255,255,.1) 0px, transparent 20px),
               radial-gradient(circle at 64% 8%,rgb(120,160,120), rgba(255,255,255,.15) 2px, transparent 40px),
@@ -90,14 +90,6 @@
         display: flex;
         justify-content: center;
         align-items: center;
-      }
-      
-      .section{
-        margin:10px;
-        padding: 0;
-        color:whitesmoke;
-        font-family: 'Trebuchet MS', sans-serif;
-        font-size: 16px;
       }
       
       .menu-background{
@@ -181,7 +173,20 @@
         grid-template-columns: 1fr;
         background:rgb(120,160,120);
         border-radius: 0 0 20px 20px;
-        padding: 0 0 10px 0;
+        padding: 0 0 20px 10px;
+      }
+
+      .section{
+        margin: 0;
+        padding: 0;
+      }
+
+      .paragraph{
+        margin: 0;
+        padding: 20px;
+        color:whitesmoke;
+        font-family: 'Trebuchet MS', sans-serif;
+        font-size: 16px;
       }
     
     </style>    
@@ -227,8 +232,8 @@
           
           <h3>A short introduction:</h3>
 
-          <p>Q: Where does the name 'Eddyn' come from?</p> 
-          <p>A: It's a spelling variant of the Celtic Briton placename 'Eidyn' (also Eiddyn, Eiddin),
+          <p class="paragraph">Q: Where does the name 'Eddyn' come from?</p> 
+          <p class="paragraph">A: It's a spelling variant of the Celtic Briton placename 'Eidyn' (also Eiddyn, Eiddin),
             thought to refer to the <a href ="https://en.wikipedia.org/wiki/Eidyn">historical region</a> surrounding modern Edinburgh. 
             The region is named several times in the <a href="https://www.gutenberg.org/files/9842/9842-h/9842-h.htm"> Y Gododdin</a>, 
             the herald Aneurin's account of the sixth-century battle of Cattraeth, fought between the native Britons and the invading Anglo-Saxons. 
