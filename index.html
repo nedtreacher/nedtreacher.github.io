@@ -121,15 +121,18 @@
       }
 
       @keyframes animate {
+        0% {
+          transform: translate(0, 0);
+        }
         100% {
-          transform: translate(-100%, 0);
+          transform: translate(0, 0);
         }
       }
       
       @media (min-width: 10000px) {
         .marquee div {
-          animation-play-state: paused;
-            }
+            animation-play-state: paused;
+        }
       }
     
       #menu {
