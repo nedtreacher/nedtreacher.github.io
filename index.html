@@ -18,13 +18,13 @@
         margin: 0;
         padding: 75px 185px 75px 185px;
         background-color:black; 
-        background-size: 1200px 625px;
+        background-size: 1300px 625px;
         background-image:
               radial-gradient(circle at 11% 96%,rgb(120,160,120), rgba(255,255,255,.2) 2px, transparent 40px),
               radial-gradient(circle at 18% 58%,rgba(120,160,120,.5), rgba(255,255,255,.1) 1px, transparent 25px),
               radial-gradient(circle at 3% 49%,rgb(120,160,120), rgba(255,255,255,.1) 0px, transparent 20px),
               radial-gradient(circle at 40% 87%,rgb(120,160,120), rgba(255,255,255,.15) 2px, transparent 40px),
-              radial-gradient(circle at 93% 50%,rgb(120,160,120), rgba(255,255,255,.2) 2px, transparent 40px),
+              radial-gradient(circle at 93% 63%,rgb(120,160,120), rgba(255,255,255,.2) 2px, transparent 40px),
               radial-gradient(circle at 94% 21%,rgba(120,160,120,.5), rgba(255,255,255,.1) 1px, transparent 25px),
               radial-gradient(circle at 87% 7%,rgb(120,160,120), rgba(255,255,255,.1) 0px, transparent 20px),
               radial-gradient(circle at 88% 29%,rgb(120,160,120), rgba(255,255,255,.15) 2px, transparent 40px),
@@ -166,6 +166,13 @@
         100%{
           transform:rotate(360deg);
         }
+      }
+
+      @media (max-width: 1000px) {
+      marquee {
+        behavior:scroll;
+        direction:left;
+        }  
       }
       
       /* Padding top right bottom left */
