@@ -123,17 +123,17 @@
         display: inline-block;
         animation: animate 10s linear infinite;
       }
-      
-      @media (min-width: 500px) {
-      .marquee div {
-        animation-play-state: paused;
-          }
-      }
 
       @keyframes animate {
         100% {
           transform: translate(-100%, 0);
         }
+      }
+      
+      @media (min-width: 500px) {
+      .marquee div {
+        animation-play-state: paused;
+          }
       }
     
       #menu {
