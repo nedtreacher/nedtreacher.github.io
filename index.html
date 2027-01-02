@@ -115,7 +115,7 @@
       }
 
       .weather-info div {
-        animation: animate 5s linear infinite;
+        animation: animate 10s linear infinite;
       }
 
       @keyframes animate {
@@ -129,6 +129,7 @@
       
       @media (min-width: 950px) {
         .weather-info div {
+            animation:unset;
             animation-play-state: paused;
         }
       }
