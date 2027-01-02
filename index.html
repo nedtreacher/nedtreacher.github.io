@@ -262,12 +262,33 @@
 
       </main>
 
-      <!-- Integrating Javascript for implementing weather banner -->
+    <!-- Integrating Javascript for implementing weather banner -->
     <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
     <script src= "https://momentjs.com/downloads/moment.min.js">
 	  </script>
 	  <script src="weather-script.js"></script>
     <script src="drop-down-script.js"></script>
+    
+     <!-- Resets banner animation when screensize changes -->
+    <script>
+      const mediaQuery = window.matchMedia('(max-width: 850px)');
+
+      function handleTabletChange(e) {
+          var element = document.getElementById('weather-info div');
+            if (e.matches) {
+              element.style.animation = 'none';
+              element.offsetHeight; /* trigger reflow */
+              element.style.animation = null; 
+            }
+        }
+
+      // Register event listener
+      mediaQuery.addListener(handleTabletChange);
+
+      // Initial check
+      handleTabletChange(mediaQuery);
+      
+    </script>
 
 
     </div>
