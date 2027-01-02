@@ -20,8 +20,8 @@
         background-color:black; 
         background-size: 1300px 625px;
         background-image:
-              radial-gradient(circle at 11% 96%,rgb(120,160,120), rgba(255,255,255,.2) 2px, transparent 40px),
-              radial-gradient(circle at 18% 58%,rgba(120,160,120,.5), rgba(255,255,255,.1) 1px, transparent 25px),
+              radial-gradient(circle at 11% 92%,rgb(120,160,120), rgba(255,255,255,.2) 2px, transparent 40px),
+              radial-gradient(circle at 15% 58%,rgba(120,160,120,.5), rgba(255,255,255,.1) 1px, transparent 25px),
               radial-gradient(circle at 3% 49%,rgb(120,160,120), rgba(255,255,255,.1) 0px, transparent 20px),
               radial-gradient(circle at 40% 87%,rgb(120,160,120), rgba(255,255,255,.15) 2px, transparent 40px),
               radial-gradient(circle at 93% 63%,rgb(120,160,120), rgba(255,255,255,.2) 2px, transparent 40px),
@@ -30,7 +30,7 @@
               radial-gradient(circle at 88% 29%,rgb(120,160,120), rgba(255,255,255,.15) 2px, transparent 40px),
               radial-gradient(circle at 10% 39%,rgb(120,160,120), rgba(255,255,255,.15) 2px, transparent 40px),
               radial-gradient(circle at 6% 12%,rgba(120,160,120,.5), rgba(255,255,255,.2) 2px, transparent 30px),
-              radial-gradient(circle at 15% 81%,rgba(120,160,120,.3), rgba(255,255,255,.1) 1px, transparent 25px),
+              radial-gradient(circle at 5% 81%,rgba(120,160,120,.3), rgba(255,255,255,.1) 1px, transparent 25px),
               radial-gradient(circle at 48% 4%,rgb(120,160,120), rgba(255,255,255,.1) 0px, transparent 20px),
               radial-gradient(circle at 64% 8%,rgba(120,160,120,.3), rgba(255,255,255,.15) 2px, transparent 40px),
               radial-gradient(circle at 89% 87%,rgb(120,160,120), rgba(255,255,255,.2) 2px, transparent 40px),
@@ -111,6 +111,20 @@
         border-color:#292929 #b8b8b8 #b8b8b8 #b8b8b8;
         animation: dawaj 1s linear infinite;
       }
+
+      @media (max-width: 1000px) {
+        .marquee div {
+          padding-left: 100%;
+          display: inline-block;
+          animation: animate 10s linear infinite;
+        }
+      }
+
+      @keyframes animate {
+        100% {
+          transform: translate(-100%, 0);
+        }
+      }
     
       #menu {
         margin: 0;
@@ -168,13 +182,6 @@
         }
       }
 
-      @media (max-width: 1000px) {
-      marquee {
-        behavior:scroll;
-        direction:left;
-        }  
-      }
-      
       /* Padding top right bottom left */
       .main {
         display: grid;
@@ -216,7 +223,7 @@
 
       <!-- Weather banner -->
       <div class="weather-info"> 
-        <marquee>
+        <div class="marquee">
           <div id="date"></div>
           <div style="font-size: 16px; display:inline;">•</div>
           <div id="city-name"></div>
@@ -226,7 +233,7 @@
           <div id="temperature"></div>
           <div style="font-size: 16px; display:inline;">•</div>
           <div id="wind-speed"></div>
-        </marquee>
+        </div>
       </div>
 
       <main class="main">
