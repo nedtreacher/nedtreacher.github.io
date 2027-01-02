@@ -18,8 +18,25 @@
         margin: 0;
         padding: 75px 185px 75px 185px;
         background-color:black; 
-        background-size: 525px 700px;
-        animation: flash 2.75s ease infinite;
+        background-size: 250px 250px;
+        background-image:
+              radial-gradient(circle at 11% 96%,rgb(120,160,120), rgba(255,255,255,.2) 2px, transparent 40px),
+              radial-gradient(circle at 18% 58%,rgba(120,160,120,.5), rgba(255,255,255,.1) 1px, transparent 25px),
+              radial-gradient(circle at 3% 49%,rgb(120,160,120), rgba(255,255,255,.1) 0px, transparent 20px),
+              radial-gradient(circle at 20% 31%,rgb(120,160,120), rgba(255,255,255,.15) 2px, transparent 40px),
+              radial-gradient(circle at 93% 50%,rgb(120,160,120), rgba(255,255,255,.2) 2px, transparent 40px),
+              radial-gradient(circle at 94% 3%,rgba(120,160,120,.5), rgba(255,255,255,.1) 1px, transparent 25px),
+              radial-gradient(circle at 87% 7%,rgb(120,160,120), rgba(255,255,255,.1) 0px, transparent 20px),
+              radial-gradient(circle at 88% 65%,rgb(120,160,120), rgba(255,255,255,.15) 2px, transparent 40px),
+              radial-gradient(circle at 10% 39%,rgb(120,160,120), rgba(255,255,255,.15) 2px, transparent 40px),
+              radial-gradient(circle at 19% 12%,rgb(120,160,120), rgba(255,255,255,.2) 2px, transparent 40px),
+              radial-gradient(circle at 15% 81%,rgba(120,160,120,.5), rgba(255,255,255,.1) 1px, transparent 25px),
+              radial-gradient(circle at 48% 4%,rgb(120,160,120), rgba(255,255,255,.1) 0px, transparent 20px),
+              radial-gradient(circle at 64% 8%,rgb(120,160,120), rgba(255,255,255,.15) 2px, transparent 40px),
+              radial-gradient(circle at 89% 87%,rgb(120,160,120), rgba(255,255,255,.2) 2px, transparent 40px),
+              radial-gradient(circle at 85% 74%,rgba(120,160,120,.5), rgba(255,255,255,.1) 1px, transparent 25px),
+              radial-gradient(circle at 80% 10%,rgb(120,160,120), rgba(255,255,255,.1) 0px, transparent 20px);
+        /* animation: flash 2.75s ease infinite; */
       }
 
       /* Controls all images */
@@ -157,60 +174,6 @@
           transform:rotate(360deg);
         }
       }
-
-      @keyframes flash {
-        0% {
-            background-image:
-              radial-gradient(circle at 23% 36%,rgba(120,160,120,.5), rgba(255,255,255,.2) 2px, transparent 40px),
-              radial-gradient(circle at 14% 78%,rgb(120,160,120), rgba(255,255,255,.1) 1px, transparent 25px),
-              radial-gradient(circle at 34% 38%,rgb(120,160,120), rgba(255,255,255,.1) 0px, transparent 20px),
-              radial-gradient(circle at 5% 85%,rgb(120,160,120), rgba(255,255,255,.15) 2px, transparent 40px),
-              radial-gradient(circle at 22% 54%,rgba(120,160,120,.5), rgba(255,255,255,.2) 0px, transparent 40px),
-              radial-gradient(circle at 16% 22%,rgb(120,160,120), rgba(255,255,255,.1) 1px, transparent 25px),
-              radial-gradient(circle at 28% 76%,rgb(120,160,120), rgba(255,255,255,.1) 0px, transparent 20px);
-        }
-        25% {
-            background-image:
-              radial-gradient(circle at 23% 36%,rgb(120,160,120), rgba(255,255,255,.2) 1px, transparent 35px),
-              radial-gradient(circle at 14% 78%,rgba(120,160,120,.5), rgba(255,255,255,.1) 0px, transparent 15px),
-              radial-gradient(circle at 34% 38%,rgb(120,160,120), rgba(255,255,255,.1) 1px, transparent 35px),
-              radial-gradient(circle at 5% 85%,rgb(120,160,120), rgba(255,255,255,.15) 1px, transparent 25px),
-              radial-gradient(circle at 22% 54%,rgba(120,160,120,.5), rgba(255,255,255,.2) 1px, transparent 40px),
-              radial-gradient(circle at 16% 22%,rgb(120,160,120), rgba(255,255,255,.1) 2px, transparent 25px),
-              radial-gradient(circle at 28% 76%,rgb(120,160,120), rgba(255,255,255,.1) 1px, transparent 20px);
-        }
-        50% {
-            background-image:
-              radial-gradient(circle at 23% 36%,rgb(120,160,120), rgba(255,255,255,.2) 0px, transparent 25px),
-              radial-gradient(circle at 14% 78%,rgba(120,160,120,.5), rgba(255,255,255,.1) 1px, transparent 25px),
-              radial-gradient(circle at 34% 38%,rgb(120,160,120), rgba(255,255,255,.1) 2px, transparent 40px),
-              radial-gradient(circle at 5% 85%,rgb(120,160,120), rgba(255,255,255,.15) 0px, transparent 10px),
-              radial-gradient(circle at 22% 54%,rgba(120,160,120,.5), rgba(255,255,255,.2) 2px, transparent 40px),
-              radial-gradient(circle at 16% 22%,rgb(120,160,120), rgba(255,255,255,.1) 1px, transparent 25px),
-              radial-gradient(circle at 28% 76%,rgb(120,160,120), rgba(255,255,255,.1) 2px, transparent 20px);
-        }
-        75% {
-            background-image:
-              radial-gradient(circle at 23% 36%,rgb(120,160,120), rgba(255,255,255,.2) 1px, transparent 35px),
-              radial-gradient(circle at 14% 78%,rgba(120,160,120,.5), rgba(255,255,255,.1) 2px, transparent 30px),
-              radial-gradient(circle at 34% 38%,rgb(120,160,120), rgba(255,255,255,.1) 1px, transparent 35px),
-              radial-gradient(circle at 5% 85%,rgb(120,160,120), rgba(255,255,255,.15) 1px, transparent 25px),
-              radial-gradient(circle at 22% 54%,rgba(120,160,120,.5), rgba(255,255,255,.2) 1px, transparent 40px),
-              radial-gradient(circle at 16% 22%,rgb(120,160,120), rgba(255,255,255,.1) 0px, transparent 25px),
-              radial-gradient(circle at 28% 76%,rgb(120,160,120), rgba(255,255,255,.1) 1px, transparent 20px);
-        }
-        100% {
-            background-image:
-              radial-gradient(circle at 23% 36%,rgb(120,160,120), rgba(255,255,255,.2) 2px, transparent 40px),
-              radial-gradient(circle at 14% 78%,rgba(120,160,120,.5), rgba(255,255,255,.1) 1px, transparent 25px),
-              radial-gradient(circle at 34% 38%,rgb(120,160,120), rgba(255,255,255,.1) 0px, transparent 20px),
-              radial-gradient(circle at 5% 85%,rgb(120,160,120), rgba(255,255,255,.15) 2px, transparent 40px),
-              radial-gradient(circle at 22% 54%,rgba(120,160,120,.5), rgba(255,255,255,.2) 0px, transparent 40px),
-              radial-gradient(circle at 16% 22%,rgb(120,160,120), rgba(255,255,255,.1) 1px, transparent 25px),
-              radial-gradient(circle at 28% 76%,rgb(120,160,120), rgba(255,255,255,.1) 0px, transparent 20px);
-            }
-      
-      } 
       
       /* Padding top right bottom left */
       .main {
@@ -264,9 +227,13 @@
           
           <h3>A short introduction:</h3>
 
-          <p>Where does the name 'Eddyn' come from? It's a spelling variant of the Celtic Briton placename 'Eidyn' (or 'Eiddyn'),
+          <p>Where does the name 'Eddyn' come from? It's a spelling variant of the Celtic Briton placename 'Eidyn' (also Eiddyn, Eiddin),
             thought to refer to the <a href ="https://en.wikipedia.org/wiki/Eidyn">historical region surrounding modern Edinburgh</a> 
-            that gave the city its name. The original meaning of the placename is unknown. </p>
+            that gave the city its name. The area is named five times in the <a href="https://www.gutenberg.org/files/9842/9842-h/9842-h.htm"> Y Gododdin</a>, 
+            the herald Aneurin's account of the sixth-century battle of Cattraeth, fought between the Britons and the Saxons. 
+            The original meaning of the placename is unclear.</p>
+          
+          <br>
 
         </div>
 
