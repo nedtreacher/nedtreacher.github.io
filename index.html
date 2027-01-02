@@ -18,7 +18,7 @@
         margin: 0;
         padding: 75px 185px 75px 185px;
         background-color:black; 
-        background-size: 1050px 625px;
+        background-size: 1200px 625px;
         background-image:
               radial-gradient(circle at 11% 96%,rgb(120,160,120), rgba(255,255,255,.2) 2px, transparent 40px),
               radial-gradient(circle at 18% 58%,rgba(120,160,120,.5), rgba(255,255,255,.1) 1px, transparent 25px),
@@ -209,15 +209,17 @@
 
       <!-- Weather banner -->
       <div class="weather-info"> 
-        <div id="date"></div>
-        <div style="font-size: 16px; display:inline;">•</div>
-        <div id="city-name"></div>
-        <div style="font-size: 16px; display:inline;">•</div>
-        <div id="icon"><img id="weather-icon" src=""></div>
-        <div style="font-size: 16px; display:inline;">•</div>
-        <div id="temperature"></div>
-        <div style="font-size: 16px; display:inline;">•</div>
-        <div id="wind-speed"></div>
+        <marquee>
+          <div id="date"></div>
+          <div style="font-size: 16px; display:inline;">•</div>
+          <div id="city-name"></div>
+          <div style="font-size: 16px; display:inline;">•</div>
+          <div id="icon"><img id="weather-icon" src=""></div>
+          <div style="font-size: 16px; display:inline;">•</div>
+          <div id="temperature"></div>
+          <div style="font-size: 16px; display:inline;">•</div>
+          <div id="wind-speed"></div>
+        </marquee>
       </div>
 
       <main class="main">
