@@ -112,17 +112,28 @@
         animation: dawaj 1s linear infinite;
       }
 
-      @media (max-width: 1000px) {
-        .marquee div {
-          padding-left: 100%;
-          display: inline-block;
-          animation: animate 10s linear infinite;
-        }
+      .marquee {
+        width: 80%;
+        white-space: nowrap;
+        overflow: hidden;
+      }
+
+      .marquee div {
+        padding-left: 100%;
+        display: inline-block;
+        animation: animate 10s linear infinite;
+        
       }
 
       @keyframes animate {
         100% {
           transform: translate(-100%, 0);
+        }
+      }
+
+      @media (min-width: 1000px) {
+        .marquee div {
+          animation-play-state: paused;
         }
       }
     
