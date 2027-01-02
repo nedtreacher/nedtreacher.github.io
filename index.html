@@ -91,8 +91,6 @@
         display: flex;
         justify-content: center;
         align-items: center;
-        white-space: nowrap;
-        overflow: hidden;
       }
       
       .menu-background{
@@ -113,15 +111,21 @@
         border-color:#292929 #b8b8b8 #b8b8b8 #b8b8b8;
         animation: dawaj 1s linear infinite;
       }
+
+      .marquee {
+          width: 80%;
+          white-space: nowrap;
+          overflow: hidden;
+        }
         
-      .weather-info div {
+      .marquee div {
         padding-left: 100%;
         display: inline-block;
         animation: animate 10s linear infinite;
       }
       
       @media (min-width: 500px) {
-      .weather-info div {
+      .marquee div {
         animation-play-state: paused;
           }
       }
@@ -228,7 +232,8 @@
       </div>
 
       <!-- Weather banner -->
-      <div class="weather-info">
+      <div class="weather-info"> 
+        <div class="marquee">
           <div id="date"></div>
           <div style="font-size: 16px; display:inline;">•</div>
           <div id="city-name"></div>
@@ -238,6 +243,7 @@
           <div id="temperature"></div>
           <div style="font-size: 16px; display:inline;">•</div>
           <div id="wind-speed"></div>
+        </div>
       </div>
 
       <main class="main">
